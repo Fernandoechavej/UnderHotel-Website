@@ -444,6 +444,7 @@ div.scroll-container img {
     flex: 0 0 100%;
     width: 100%;
     max-width: 100%;
+    scroll-snap-type: proximity;
     scroll-snap-align: start;
     scroll-snap-stop: always;
     border-radius: 10px;
