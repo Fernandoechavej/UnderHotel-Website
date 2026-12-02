@@ -10,3 +10,15 @@ document.querySelectorAll(".fraction-control").forEach((bar) => {
     slider.addEventListener("input", updateValue);
     updateValue();
 });
+
+document
+    .querySelectorAll('.D20-botao[aria-label="Dado de 20 lados"]')
+    .forEach((botao) => {
+        botao.addEventListener("click", RolarD20);
+    });
+
+document
+    .querySelectorAll('.D20-botao[aria-label="Dado de 6 lados"]')
+    .forEach((botao) => {
+        botao.addEventListener("click", RolarD6);
+    });
